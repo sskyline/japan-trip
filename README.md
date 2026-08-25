@@ -1,36 +1,22 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 京都·东京 七日 — 行程网站
 
-## Getting Started
+2026.11.25 – 12.1,阪进东出,公共交通。数据来源:`26京都.xlsx`(未入库)。
 
-First, run the development server:
+线上地址(GitHub Pages):**https://sskyline.github.io/**
+
+## 常用命令
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm dev          # 本地开发 → http://localhost:3000
+pnpm build        # 静态导出到 out/
+scripts/deploy.sh # 构建并发布到 GitHub Pages(强制更新 gh-pages 分支)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 结构
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/data/` — 行程/地点/路线数据(本地 JSON,WGS84 坐标;路线为示意)
+- `src/components/` — TripApp(布局)、TripMap(地图)、Timeline(行程)、Panels(餐厅/备忘/物品)
+- `public/images/sights/` — 景点照片(Wikimedia Commons / Pexels,署名见弹窗)
+- `public/vendor/` — MapLibre worker(maplibre-gl 升级后必须重新拷贝)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+地图瓦片来自 OpenFreeMap,浏览器端直接请求,无 API key。
