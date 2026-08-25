@@ -31,7 +31,9 @@ type BasemapId = keyof typeof BASEMAPS;
 // resolution yields "" and the worker never starts. Point it at the vendored
 // worker in public/ (worker + shared chunk must stay in sync with the
 // installed maplibre-gl version).
-maplibregl.setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
+maplibregl.setWorkerUrl(
+  `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/vendor/maplibre-gl-worker.mjs`
+);
 
 const SOLID_MODES: Mode[] = ["shinkansen", "express", "rail", "bus", "tour"];
 const ALL_MODES = Object.keys(MODE_META) as Mode[];

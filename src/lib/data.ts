@@ -108,6 +108,16 @@ export interface Restaurant {
 export const places = placesRaw as unknown as FeatureCollection<PlaceFeature>;
 export const routes = routesRaw as unknown as FeatureCollection<RouteFeature>;
 
+// On GitHub Pages the site lives under /japan-trip; image paths in
+// places.json stay root-relative and get prefixed once here.
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+if (BASE) {
+  for (const f of places.features) {
+    const p = f.properties;
+    if (p.img) p.img = BASE + p.img;
+  }
+}
+
 export const trip = tripRaw as unknown as {
   meta: {
     title: string;

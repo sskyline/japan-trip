@@ -2,7 +2,7 @@
 
 2026.11.25 – 12.1,阪进东出,公共交通。数据来源:`26京都.xlsx`(未入库)。
 
-线上地址(GitHub Pages):**https://sskyline.github.io/**
+线上地址(GitHub Pages):**https://sskyline.github.io/japan-trip/**
 
 ## 常用命令
 
