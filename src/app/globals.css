@@ -1,26 +1,93 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-paper: #faf7f2;
+  --color-paper-deep: #f1ede4;
+  --color-ink: #2a2d33;
+  --color-ink-soft: #6f6a60;
+  --color-line: #e3ddd0;
+  --color-shu: #c93b2a;
+  --color-ai: #3d6fb4;
+  --font-sans: -apple-system, "PingFang SC", "Hiragino Sans GB",
+    "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-display: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "SimSun",
+    serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-paper);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #c93b2a22;
+}
+
+/* MapLibre popup — renderer-widget exception (third-party map widget DOM) */
+.maplibregl-popup-content {
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--color-ink);
+  box-shadow: 0 6px 24px rgb(42 45 51 / 0.16);
+  max-width: 260px;
+}
+.maplibregl-popup-content .popup-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+.maplibregl-popup-content .popup-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: -2px 0 6px;
+  background: var(--color-paper-deep);
+}
+.maplibregl-popup-content .popup-credit {
+  margin-top: 3px;
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--color-ink-soft);
+}
+.maplibregl-popup-content .popup-credit a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px dotted var(--color-ink-soft);
+}
+.maplibregl-popup-content .popup-note {
+  color: var(--color-ink-soft);
+}
+.maplibregl-popup-content a {
+  color: var(--color-ai);
+  text-decoration: underline;
+}
+.maplibregl-popup-close-button {
+  font-size: 15px;
+  padding: 2px 6px;
+}
+
+/* Keep OpenFreeMap / OSM / OMT attribution visible but quiet */
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+  background: rgb(250 247 242 / 0.75);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }

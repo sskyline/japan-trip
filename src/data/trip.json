@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "title": "京都 · 东京 七日",
+    "subtitle": "阪进东出 · 公共交通",
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-01",
+    "plan": "行程以「阪进东出」表为准;大阪往返方案见 Excel 备查",
+    "flights": [
+      { "no": "CA161", "route": "北京首都 PEK → 大阪关西 KIX", "time": "11/25 16:15–20:10", "price": "¥1672" },
+      { "no": "CA182", "route": "东京羽田 HND → 北京首都 PEK", "time": "12/1 14:20–17:40", "price": "¥1776" }
+    ],
+    "source": "26京都.xlsx"
+  },
+  "days": [
+    {
+      "id": 1,
+      "date": "11-25",
+      "weekday": "周三",
+      "title": "抵达 · 北京 → 大阪 → 京都",
+      "base": "京都",
+      "summary": "傍晚落地关西机场,Haruka 特急直达京都站,住四条乌丸一带。",
+      "notes": ["建国门→首都机场地铁约1小时,14:00前出门较稳妥", "落地出关到京都约2小时,到酒店预计22:30前后"],
+      "entries": [
+        { "id": "d1-e1", "time": "14:00", "kind": "note", "title": "建国门出发去首都机场", "detail": "地铁约1小时" },
+        { "id": "d1-e2", "time": "16:15", "kind": "transport", "title": "CA161 北京 → 大阪关西", "detail": "16:15–20:10 · ¥1672", "routeId": "r-d1-flight" },
+        { "id": "d1-e3", "time": "20:40", "kind": "transport", "title": "JR Haruka 特急 → 京都站", "detail": "出关后乘车,约80分钟;可刷 ICOCA 或买优惠票", "routeId": "r-d1-haruka" },
+        { "id": "d1-e4", "time": "22:10", "kind": "transport", "title": "京都站 → 酒店", "detail": "地铁乌丸线2站或打车,约10分钟", "routeId": "r-d1-hotel" },
+        { "id": "d1-e5", "time": "22:30", "kind": "checkin", "title": "入住 Gimmond Kyoto / Garner 四条乌丸", "detail": "两家候选,10/17 前可免费取消", "placeIds": ["gimmond", "garner"], "status": "candidate" }
+      ]
+    },
+    {
+      "id": 2,
+      "date": "11-26",
+      "weekday": "周四",
+      "title": "京都市区 · 清水寺到金阁寺",
+      "base": "京都",
+      "summary": "清水寺 → 八坂神社 → 祗园 → 二条城 → 金阁寺,买交通一日券。",
+      "notes": ["买巴士地铁 1-day pass", "红叶季清水寺人多,宜早出发"],
+      "entries": [
+        { "id": "d2-e1", "time": "08:30", "kind": "transport", "title": "酒店 → 清水寺", "routeId": "r-d2-a" },
+        { "id": "d2-e2", "time": "09:00", "kind": "sight", "title": "清水寺", "placeIds": ["kiyomizu"] },
+        { "id": "d2-e3", "time": "11:00", "kind": "transport", "title": "二年坂·三年坂 → 八坂神社", "detail": "步行约25分钟", "routeId": "r-d2-b" },
+        { "id": "d2-e4", "time": "11:30", "kind": "sight", "title": "八坂神社 · 祗园花见小路", "routeId": "r-d2-c", "placeIds": ["yasaka", "gion"] },
+        { "id": "d2-e5", "time": "13:30", "kind": "transport", "title": "祗园 → 二条城", "detail": "巴士约20分钟", "routeId": "r-d2-d" },
+        { "id": "d2-e6", "time": "14:00", "kind": "sight", "title": "二条城", "placeIds": ["nijo"] },
+        { "id": "d2-e7", "time": "15:30", "kind": "transport", "title": "二条城 → 金阁寺", "detail": "巴士约25分钟", "routeId": "r-d2-e" },
+        { "id": "d2-e8", "time": "16:00", "kind": "sight", "title": "金阁寺", "placeIds": ["kinkakuji"] },
+        { "id": "d2-e9", "time": "17:30", "kind": "transport", "title": "金阁寺 → 四条", "routeId": "r-d2-f" },
+        { "id": "d2-e10", "time": "18:00", "kind": "food", "title": "晚饭:四条/祗园一带", "detail": "候选:権太呂(荞麦面)、う桶や(鳗鱼饭)、ASSEMBLAGES(甜品)", "placeIds": ["gontaro", "uokeya", "assemblages"], "status": "candidate" }
+      ]
+    },
+    {
+      "id": 3,
+      "date": "11-27",
+      "weekday": "周五",
+      "title": "大原 · 琉璃光院 · 贵船",
+      "base": "京都",
+      "summary": "brunch 后去三千院,下午琉璃光院,傍晚贵船,回市区吃饭。",
+      "notes": ["买 1-day pass", "琉璃光院需预约(明信片当落 9/25)", "红叶季大原巴士可能排队,留余量"],
+      "entries": [
+        { "id": "d3-e1", "time": "10:30", "kind": "transport", "title": "市区 → 大原", "detail": "巴士约1小时", "routeId": "r-d3-a" },
+        { "id": "d3-e2", "time": "12:00", "kind": "sight", "title": "三千院", "detail": "游览约1.5小时", "placeIds": ["sanzenin"] },
+        { "id": "d3-e3", "time": "13:40", "kind": "transport", "title": "大原 → 八濑", "detail": "巴士约20分钟", "routeId": "r-d3-b" },
+        { "id": "d3-e4", "time": "14:00", "kind": "sight", "title": "琉璃光院", "detail": "15:00 出门", "placeIds": ["rurikoin"], "status": "booking" },
+        { "id": "d3-e5", "time": "15:10", "kind": "transport", "title": "八濑 → 贵船口 → 贵船神社", "detail": "睿山电铁宝ヶ池换乘,贵船口步行约25分钟", "routeId": "r-d3-c" },
+        { "id": "d3-e6", "time": "16:00", "kind": "sight", "title": "贵船神社", "detail": "17:00 离开", "placeIds": ["kibune"] },
+        { "id": "d3-e7", "time": "17:10", "kind": "transport", "title": "贵船 → 出町柳 → 市区", "routeId": "r-d3-e" },
+        { "id": "d3-e8", "time": "18:30", "kind": "food", "title": "晚饭回市区吃", "detail": "候选:山元麺蔵(乌冬·冈崎)、叙叙苑(京都站)", "placeIds": ["yamamoto", "jojoen"], "status": "candidate" }
+      ]
+    },
+    {
+      "id": 4,
+      "date": "11-28",
+      "weekday": "周六",
+      "title": "京都收尾 → 新干线 → 东京",
+      "base": "东京",
+      "summary": "伏见稻荷、东福寺,或直接在京都 city walk;傍晚新干线去东京。",
+      "notes": ["行李:拿行李去京都站寄存,或出门前寄存酒店", "新干线约2小时15分,最晚20:00出发", "备选:早上直接出发去东京,下午在东京逛"],
+      "entries": [
+        { "id": "d4-e1", "time": "09:00", "kind": "transport", "title": "酒店 → 伏见稻荷", "detail": "京都站换JR奈良线,约25分钟", "routeId": "r-d4-a" },
+        { "id": "d4-e2", "time": "09:30", "kind": "sight", "title": "伏见稻荷大社 · 千本鸟居", "placeIds": ["fushimi-inari"] },
+        { "id": "d4-e3", "time": "12:00", "kind": "transport", "title": "伏见稻荷 → 东福寺", "detail": "步行约20分钟", "routeId": "r-d4-b" },
+        { "id": "d4-e4", "time": "12:30", "kind": "sight", "title": "东福寺", "detail": "红叶名所", "placeIds": ["tofukuji"] },
+        { "id": "d4-e5", "time": "15:00", "kind": "transport", "title": "东福寺 → 京都站", "routeId": "r-d4-c" },
+        { "id": "d4-e6", "time": "16:00", "kind": "note", "title": "京都站取行李 · 晚饭/便当", "detail": "叙叙苑在伊势丹7F,也可买駅弁上车", "placeIds": ["kyoto-sta", "jojoen"] },
+        { "id": "d4-e7", "time": "18:00", "kind": "transport", "title": "新干线 → 东京站", "detail": "约2小时15分,最晚20:00出发", "routeId": "r-d4-d" },
+        { "id": "d4-e8", "time": "20:30", "kind": "checkin", "title": "入住东京站附近酒店", "placeIds": ["tokyo-hotel"], "status": "candidate" }
+      ]
+    },
+    {
+      "id": 5,
+      "date": "11-29",
+      "weekday": "周日",
+      "title": "镰仓一日游",
+      "base": "东京",
+      "summary": "横须贺线直达镰仓,八幡宫、大佛、长谷寺、江之岛,当晚回东京。",
+      "notes": ["具体景点为草案,可按天气删减", "江之岛天气好可望见富士山"],
+      "entries": [
+        { "id": "d5-e1", "time": "08:30", "kind": "transport", "title": "东京站 → 镰仓站", "detail": "JR横须贺线约1小时", "routeId": "r-d5-a" },
+        { "id": "d5-e2", "time": "09:45", "kind": "sight", "title": "小町通 → 鹤冈八幡宫", "routeId": "r-d5-b", "placeIds": ["hachimangu"], "status": "candidate" },
+        { "id": "d5-e3", "time": "12:00", "kind": "transport", "title": "镰仓 → 长谷(江之电)", "routeId": "r-d5-c" },
+        { "id": "d5-e4", "time": "13:00", "kind": "sight", "title": "高德院大佛 · 长谷寺", "routeId": "r-d5-d", "placeIds": ["kotokuin", "hasedera"], "status": "candidate" },
+        { "id": "d5-e5", "time": "15:30", "kind": "transport", "title": "长谷 → 江之岛", "detail": "江之电沿海段", "routeId": "r-d5-e" },
+        { "id": "d5-e6", "time": "16:00", "kind": "sight", "title": "江之岛", "placeIds": ["enoshima"], "status": "candidate" },
+        { "id": "d5-e7", "time": "17:30", "kind": "transport", "title": "江之岛 → 东京", "routeId": "r-d5-f" }
+      ]
+    },
+    {
+      "id": 6,
+      "date": "11-30",
+      "weekday": "周一",
+      "title": "富士山一日游 · 东京夜景",
+      "base": "东京",
+      "summary": "携程/飞猪富士山一日团,傍晚六本木 Hills 或芝公园看东京塔夜景。",
+      "notes": ["一日团需提前在携程/飞猪预订", "典型路线:河口湖、新仓山浅间公园、忍野八海,以实际团为准", "夜景二选一:六本木 Hills 展望台 / 芝公园"],
+      "entries": [
+        { "id": "d6-e1", "time": "08:00", "kind": "transport", "title": "东京 → 河口湖", "detail": "一日游团集合出发,约2小时", "routeId": "r-d6-a", "status": "booking" },
+        { "id": "d6-e2", "time": "10:00", "kind": "sight", "title": "河口湖 · 新仓山浅间公园", "routeId": "r-d6-b", "placeIds": ["kawaguchiko", "arakurayama"], "status": "candidate" },
+        { "id": "d6-e3", "time": "14:00", "kind": "sight", "title": "忍野八海", "routeId": "r-d6-c", "placeIds": ["oshino"], "status": "candidate" },
+        { "id": "d6-e4", "time": "16:30", "kind": "transport", "title": "返回东京", "routeId": "r-d6-d" },
+        { "id": "d6-e5", "time": "18:30", "kind": "sight", "title": "六本木 Hills 看东京塔夜景", "detail": "或去芝公园;二选一", "routeId": "r-d6-e", "placeIds": ["roppongi-hills", "tokyo-tower", "shiba-park"], "status": "candidate" }
+      ]
+    },
+    {
+      "id": 7,
+      "date": "12-01",
+      "weekday": "周二",
+      "title": "返程 · 东京 → 北京",
+      "base": "—",
+      "summary": "东京站到羽田约半小时,14:20 起飞回北京。",
+      "notes": ["羽田三个航站楼展望台都在安检外,早到可先托运行李再去", "东京站→羽田约30分钟,11:30前到机场较稳妥"],
+      "entries": [
+        { "id": "d7-e1", "time": "10:30", "kind": "transport", "title": "酒店 → 东京站 → 羽田机场T3", "detail": "约30–40分钟", "routeId": "r-d7-b" },
+        { "id": "d7-e2", "time": "11:30", "kind": "note", "title": "托运后可去展望台", "detail": "安检外", "placeIds": ["hnd"] },
+        { "id": "d7-e3", "time": "14:20", "kind": "transport", "title": "CA182 羽田 → 北京首都", "detail": "14:20–17:40 · ¥1776", "routeId": "r-d7-c" }
+      ]
+    }
+  ],
+  "memos": [
+    { "id": "m1", "title": "签证", "detail": "提前三个月可以准备,8月底9月初办理", "due": "2026-09 上旬", "tag": "通用" },
+    { "id": "m2", "title": "酒店免费取消截止", "detail": "Excel 日期 46312 = 2026-10-17,在此之前可免费取消", "due": "2026-10-17", "tag": "通用" },
+    { "id": "m3", "title": "琉璃光院预约", "detail": "明信片预约中,9/25 当落;暂定 9/15 看官网", "due": "2026-09-15", "tag": "D3 需要", "link": "https://rurikoin.komyoji.com/admission/" },
+    { "id": "m4", "title": "京阪电车 pass", "detail": "研究一下,合适的话能 cover 贵船和伏见稻荷的票钱(贵船去不去另说)", "due": "出发前", "tag": "通用" },
+    { "id": "m5", "title": "新干线/南海特急优惠票", "detail": "11月再看", "due": "2026-11", "tag": "通用" },
+    { "id": "m6", "title": "富士山一日游", "detail": "携程/飞猪提前预订", "due": "11月中旬", "tag": "D6 需要" },
+    { "id": "m7", "title": "佑斋亭预约", "detail": "7/19 已开放至 10/31;7/25、7/31、8/1 分别查看 —— 岚山相关,当前阪进东出方案不含岚山,备用", "due": "备用", "tag": "备用(岚山)", "link": "https://yusai.kyoto/" },
+    { "id": "m8", "title": "保津川漂流 / 岚山小火车", "detail": "提前三个月/一个月旅日小程序预约 —— 岚山相关,当前方案备用", "due": "备用", "tag": "备用(岚山)" }
+  ],
+  "restaurants": [
+    { "id": "jojoen", "name": "叙叙苑 JR京都伊势丹店", "type": "烤肉", "area": "京都站 伊势丹7F", "price": "—", "booking": "提前两个月可约(约9/26起可约11月底)", "link": "https://booking.resty.jp/webrsv/search/s014005101/24869?language=zh-Hans", "note": "适合 D1 深夜到达外的京都站行程,或 D4 上车前" },
+    { "id": "gontaro", "name": "権太呂 四条本店", "type": "荞麦面", "area": "四条河原町一带", "price": "¥1,000–2,000", "booking": "也可以定", "link": "https://tabelog.com/kyoto/A2601/A260202/26001546/", "note": "离酒店近,适合 D2 市区日" },
+    { "id": "uokeya", "name": "う桶や う", "type": "鳗鱼饭", "area": "祗园", "price": "¥3,000–7,000", "booking": "最好是定", "link": "https://autoreserve.com/zh-cn/restaurants/toKfNaZeA4qSHknHL6KJ", "note": "适合 D2 或 D3 晚饭" },
+    { "id": "yamamoto", "name": "山元麺蔵", "type": "乌冬面", "area": "平安神宫附近", "price": "¥1,000–2,000", "booking": "提前三天预定,12小时内取消有手续费", "link": "https://www.tablecheck.com/shops/yamamotomenzou/reserve", "note": "适合 D3 贵船回来后(顺路冈崎)" },
+    { "id": "ebata", "name": "焼肉 江畑", "type": "烤肉", "area": "北边,近北野天满宫", "price": "¥3,000–8,000", "booking": "17点左右不排队", "note": "烤内脏+白米饭+泡菜;D2 金阁寺回程方向" },
+    { "id": "assemblages", "name": "ASSEMBLAGES KAKIMOTO", "type": "甜品", "area": "京都御苑南侧(神宫丸太町)", "price": "—", "booking": "周二休,另有不定休", "link": "https://www.assemblages.jp/", "note": "据说非常好吃;注意 12/1 是周二但那天已在东京" }
+  ],
+  "packing": [
+    { "group": "随身重要", "items": ["手机", "钱包", "钥匙", "身份证", "护照夹", "信用卡", "钱(按1天1w)"] },
+    { "group": "电子", "items": ["电脑", "鼠标", "转换插头", "电话卡", "移动电源", "相机、备用电池", "充电器", "耳机"] },
+    { "group": "出行", "items": ["ICOCA", "伞", "本子、笔", "朱印帐"] },
+    { "group": "衣物洗护", "items": ["3-4套左右的衣服", "拖鞋", "毛巾", "睡衣", "洗漱包", "一次性雨衣?", "洗脸巾", "湿巾、眼镜布", "口罩", "布洛芬、创可贴?"] }
+  ]
+}

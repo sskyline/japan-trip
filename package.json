@@ -9,9 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@turf/bbox": "^7.4.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.33.0",
+    "maplibre-gl": "^6.4.1",
     "next": "16.3.1",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
